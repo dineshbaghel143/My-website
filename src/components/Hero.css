@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.hero {
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(
+      circle at 20% 20%,
+      rgba(255, 255, 255, 0.06),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #12001e, #2b0a3d, #1a002a);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* HEADER */
+.hero-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 60px;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 800;
+  color: #c084fc;
+}
+
+.logo span {
+  color: #ec4899;
+}
+
+/* MENU ICON */
+.menu {
+  width: 26px;
+  cursor: pointer;
+}
+
+.menu span {
+  display: block;
+  height: 3px;
+  background: white;
+  margin: 5px 0;
+  border-radius: 2px;
+}
+
+/* CONTENT */
+.hero-content {
+  max-width: 900px;
+  padding: 80px 60px;
+}
+
+.hero-content h1 {
+  font-size: 80px;
+  line-height: 1.05;
+  font-weight: 800;
+}
+
+.hero-content h1 span {
+  color: #c084fc;
+}
+
+.hero-content p {
+  margin-top: 28px;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 520px;
+}
+
+/* BUTTON */
+.cta {
+  margin-top: 40px;
+  padding: 14px 32px;
+  font-size: 16px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  color: white;
+  cursor: pointer;
+}
+
+/* CHAT BUTTON */
+.chat-btn {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  width: 56px;
+  height: 56px;
+  background: #d946ef;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+/* FLOATING DOTS */
+.dots-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(#a855f7 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.25;
+  pointer-events: none;
+}
